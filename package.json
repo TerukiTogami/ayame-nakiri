@@ -2,7 +2,7 @@
   "name": "ayame-nakiri",
   "displayName": "Ayame Nakiri Theme",
   "description": "Ayame Nakiri theme for VSCode",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "publisher": "TerukiTogami",
   "repository": {
     "type": "git",
@@ -22,6 +22,10 @@
     "Themes"
   ],
   "icon": "Images/icon.png",
+  "galleryBanner": {
+    "color": "#832e4b",
+    "theme": "dark"
+  },
   "contributes": {
     "themes": [
       {
